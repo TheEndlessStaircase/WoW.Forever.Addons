@@ -1,0 +1,10 @@
+<Bindings>
+	<Binding name="JYNKSED_HNT_ALL" header="JYNKSED_HNT" category="ADDONS">JynksedHNT_Bind("all")</Binding>
+	<Binding name="JYNKSED_HNT_TRAINERS" category="ADDONS">JynksedHNT_Bind("trainers")</Binding>
+	<Binding name="JYNKSED_HNT_CLASS" category="ADDONS">JynksedHNT_Bind("class")</Binding>
+	<Binding name="JYNKSED_HNT_PROF" category="ADDONS">JynksedHNT_Bind("prof")</Binding>
+	<Binding name="JYNKSED_HNT_FLIGHTS" category="ADDONS">JynksedHNT_Bind("flights")</Binding>
+	<Binding name="JYNKSED_HNT_RECIPES" category="ADDONS">JynksedHNT_Bind("recipes")</Binding>
+	<Binding name="JYNKSED_HNT_DUNGEONS" category="ADDONS">JynksedHNT_Bind("dungeons")</Binding>
+	<Binding name="JYNKSED_HNT_NOTES" category="ADDONS">JynksedHNT_Bind("notes")</Binding>
+</Bindings>

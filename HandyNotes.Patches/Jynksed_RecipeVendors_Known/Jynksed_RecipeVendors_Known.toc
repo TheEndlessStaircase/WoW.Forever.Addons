@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Patch - Recipe Vendors Known is Jynksed
+## Notes: Colours Recipe Vendors' tooltip: green = already learned, red = skill too low.
+## Author: aJynks
+## Version: 1.2
+## Category: Map
+## Group: HandyNotes
+## RequiredDeps: HandyNotes, HandyNotes_RecipeVendors
+## IconTexture: Interface\ICONS\INV_Scroll_03
+
+Known.lua
