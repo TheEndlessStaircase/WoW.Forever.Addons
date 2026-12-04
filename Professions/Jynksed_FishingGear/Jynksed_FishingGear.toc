@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Fishing Gear - isJynksed
+## Notes: Swaps you into your fishing gear and back, with one key to put it on, cast and hook. Fishing key and double-click based on Better Fishing by Yuyuli.
+## Author: aJynks
+## Version: 1.1.2
+## Category: Professions
+## IconTexture: Interface\Icons\inv_fishingpole_02
+## SavedVariablesPerCharacter: FishingGearCharDB
+
+Core.lua
+Buttons.lua
+Fishing.lua
+Options.lua

@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="CLICK FishingGearButton:LeftButton" header="FISHINGGEAR" category="ADDONS"/>
+	<Binding name="CLICK FishingGearSkullButton:LeftButton" category="ADDONS"/>
+	<Binding name="CLICK FishingGearKeyButton:LeftButton" category="ADDONS"/>
+</Bindings>
