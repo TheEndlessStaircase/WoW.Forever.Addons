@@ -1,0 +1,8 @@
+<Bindings>
+	<Binding name="DEPOSITBOXREMASTERED_TOGGLE" header="DEPOSITBOXREMASTERED" category="ADDONS">
+		DepositBoxRemastered_Toggle()
+	</Binding>
+	<Binding name="DEPOSITBOXREMASTERED_STATS" category="ADDONS">
+		DepositBoxRemastered_ToggleStats()
+	</Binding>
+</Bindings>

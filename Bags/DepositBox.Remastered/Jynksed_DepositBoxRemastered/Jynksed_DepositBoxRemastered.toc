@@ -1,0 +1,44 @@
+## Interface: 16001
+## Title: DepositBox Remastered - isJynksed
+## Notes: Puts a share of every gold you earn into a Deposit Box your bags (and vendors) can't spend.
+## Author: aJynks
+## Version: 0.9.17
+## Category: Bags & Inventory
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## SavedVariables: DepositBoxRemasteredDB
+## X-Credits: Inspired by the original DepositBox addon.
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Core\Ledger.lua
+Compat.lua
+Data.lua
+API.lua
+Income.lua
+IncomeChat.lua
+Profiles.lua
+Gates\Gates.lua
+Gates\Merchant.lua
+Gates\Repair.lua
+Gates\Trainer.lua
+Gates\Travel.lua
+Gates\Mail.lua
+Gates\Trade.lua
+Gates\GuildBank.lua
+Gates\Bank.lua
+Gates\AuctionHouse.lua
+Gates\Services.lua
+Tracker.lua
+Display.lua
+Broker.lua
+UI\BoxWindow.lua
+UI\Options.lua
+UI\Stats.lua
+UI\Diag.lua
+UI\PayBar.lua
+MailLoans.lua
+Slash.lua
+Main.lua

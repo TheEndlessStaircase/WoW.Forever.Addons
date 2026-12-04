@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Plugin : Baganator
+## Notes: Optional: makes Baganator's gold show your Purse (what's left after your savings).
+## Author: aJynks
+## Version: 0.4.3
+## Category: Bags & Inventory
+## Group: Jynksed_DepositBoxRemastered
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## Dependencies: Jynksed_DepositBoxRemastered, Baganator, Syndicator
+
+Baganator.lua

@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Plugin : Junk
+## Notes: Optional part of DepositBox Remastered: destroy your cheapest junk (Alt+click the icon) and make room while looting with full bags. Untick to remove all destroy features.
+## Author: aJynks
+## Version: 0.8.4
+## Dependencies: Jynksed_DepositBoxRemastered
+## Group: Jynksed_DepositBoxRemastered
+## Category: Bags & Inventory
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+
+Junk.lua

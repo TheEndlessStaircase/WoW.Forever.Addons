@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Plugin : Bagnon
+## Notes: Optional: makes Bagnon's bag gold show spendable gold (what's left after the Deposit Box).
+## Author: aJynks
+## Version: 0.4.3
+## Category: Bags & Inventory
+## Group: Jynksed_DepositBoxRemastered
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## Dependencies: Jynksed_DepositBoxRemastered, Bagnon
+
+Bagnon.lua
